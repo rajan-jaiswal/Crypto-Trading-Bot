@@ -1,0 +1,16 @@
+# Binance Futures Testnet Trading Bot - Job Application
+# Requirements for Junior Python Developer Position
+
+# Core dependencies
+python-binance==1.0.19
+python-dotenv==1.0.0
+requests==2.31.0
+
+# Web interface dependencies (bonus feature)
+flask==3.0.0
+rich==13.7.0
+colorama==0.4.6
+
+# Development and testing
+pytest==7.4.0
+pytest-cov==4.1.0
